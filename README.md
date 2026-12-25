@@ -24,4 +24,4 @@ This is a frontend prototype. Dashboard data and simulated actions are local dem
 
 ## Deployment
 
-Every push to `main` rebuilds the static site and publishes it to GitHub Pages through the `gh-pages` branch.
+Every push to `main` rebuilds the static site and publishes it to GitHub Pages with GitHub Actions.
