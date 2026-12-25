@@ -1,6 +1,6 @@
 # AgentGuard UI Prototype
 
-A cinematic AgentGuard product-story website with an interactive security console.
+ AgentGuard::product-story website with an interactive security console.
 
 **Live demo:** https://abhiramrajeev.github.io/Agentguard-Initial-prototype/
 
