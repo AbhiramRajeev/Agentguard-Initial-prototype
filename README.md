@@ -15,7 +15,6 @@ Open http://localhost:3000.
 
 ## Experience
 
-- Animated cinematic landing page with a glowing security core, orbital motion, particle effects and atmospheric grid.
 - Scroll-based product storytelling with interactive feature panels.
 - Four decision outcomes: Allow, Recover, Ask and Block.
 - Open the existing interactive dashboard using **Open console** / **Explore the console**.
